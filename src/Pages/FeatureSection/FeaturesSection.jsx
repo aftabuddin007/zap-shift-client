@@ -63,7 +63,7 @@ const FeaturesSection = () => {
 
           {/* Text */}
           <motion.div
-            className="w-full md:w-2/3 text-center md:text-left space-y-2"
+            className="w-full md:w-2/3 text-center md:text-left space-y-2 px-4"
           >
             <h2 className="font-semibold text-xl">{item.title}</h2>
             <p className="text-gray-600 leading-relaxed text-sm md:text-base">
